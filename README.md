@@ -36,6 +36,7 @@ Hey, I'm **cauz**. I build things — from software and automation to hardware e
 
 | Project | Status | Stack | Links |
 |---|---|---|---|
+| **C-lab** | 🟢 Completed | Docker · Network · HomeLabbing | [View Lab (Read-ONLY)](https://cauz.is-a.dev/lab) |
 | **Rispense Android** | 🟡 In development | React Native · Expo · Firebase | [Repository](https://github.com/Ur-cauz/Rispense-Android) |
 | **Rispense Waitlist** | 🟢 Live | React · Firebase | [Visit website](https://rispense.app/) |
 | **CJAM** | 🔵 Hardware project | ESP32 · C++ · PCB Design | [Repository](https://github.com/Ur-cauz/CJAM) |
