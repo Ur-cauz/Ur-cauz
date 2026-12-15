@@ -1,12 +1,5 @@
 # Hey there, I'm cauz 👋
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=13,21,25&height=200&section=header&text=Hey%20there,%20I'm%20cauz&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20tools%20that%20feel%20alive&descAlignY=58&descSize=18&descColor=ffffff" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B57BFF&center=true&vCenter=true&width=650&lines=Full-stack+Developer;Building+Rispense;Experimenting+with+Embedded+Systems;PCB+Design+%26+3D+Modeling;Always+Shipping%2C+Always+Learning" alt="Typing SVG" />
-</p>
 
 ---
 
