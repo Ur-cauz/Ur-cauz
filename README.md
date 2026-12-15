@@ -3,17 +3,17 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
 Hey, I'm **cauz**. I build things — from software and automation to hardware experiments.
 
 **Currently working on:**
 
-- 🚀 Building **Rispense**, a personal finance app
-- 🛠️ Working on client projects and automation scripts
-- 🔌 Designing custom PCBs and experimenting with embedded systems
-- 🎨 Exploring 3D modeling and product design
-- 💬 Always down to talk code, side projects, and automation
+- Building **Rispense**, a personal finance app
+- Working on client projects and automation scripts
+- Designing custom PCBs and experimenting with embedded systems
+- Exploring 3D modeling and product design
+- Always down to talk code, side projects, and automation
 
 > *"The best tools disappear — they just get out of your way."*
 
