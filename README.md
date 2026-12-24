@@ -1,11 +1,11 @@
-# Hey there, I'm cauz 👋
+# Hey there, I'm Ayaan 👋
 
 
 ---
 
 ## About Me
 
-Hey, I'm **cauz**. I build things — from software and automation to hardware experiments.
+Hey, I'm **Ayaan**. I build things — from software and automation to hardware experiments (Yeah i do USE Ai init).
 
 **Currently working on:**
 
