@@ -1,80 +1,25 @@
-# Hey there, I'm Ayaan 👋
+<img src="images/banner.png" width="838" alt="Ayaan. I build web apps, bots, home servers and the circuit boards to go with them.">
 
+<a href="https://www.cauzlab.in"><img src="images/b-site.png" height="48" alt="My website"></a> <a href="https://www.cauzlab.in/lab"><img src="images/b-lab.png" height="48" alt="C-LAB status"></a> <a href="mailto:urcauzz@gmail.com"><img src="images/b-mail.png" height="48" alt="Email me"></a> <a href="https://discord.gg/uujW9psSvt"><img src="images/b-discord.png" height="48" alt="Discord"></a>
 
----
+I'm a computer science student who learns by building things and then keeping them running: the app on the phone, the server behind it, and sometimes the hardware too.
 
-## About Me
+## Featured work
 
-Hey, I'm **Ayaan**. I build things — from software and automation to hardware experiments (Yeah i do USE Ai init).
+<a href="https://www.cauzlab.in/lab"><img src="images/clab.png" width="415" alt="C-LAB, my home server for media, files, DNS and games, with a control panel I built. Docker, Linux, networking, Python."></a> <a href="https://www.cauzlab.in/lab"><img src="images/panel.png" width="415" alt="The C-LAB control panel, with sample data"></a> <a href="https://github.com/Ur-cauz/CJAM"><img src="images/board.png" width="415" alt="The CJAM circuit board"></a> <a href="https://github.com/Ur-cauz/CJAM"><img src="images/cjam.png" width="415" alt="CJAM, an open-source ESP32 board with three radios, for learning about 2.4 GHz wireless. ESP32, C++, PCB design, MIT licence."></a>
 
-**Currently working on:**
+CJAM's schematics, Gerber files and 3D case are all in its repo.
 
-- Building **Rispense**, a personal finance app
-- Working on client projects and automation scripts
-- Designing custom PCBs and experimenting with embedded systems
-- Exploring 3D modeling and product design
-- Always down to talk code, side projects, and automation
+## More projects
 
-> *"The best tools disappear — they just get out of your way."*
+<a href="https://rispense.app"><img src="images/rispense.png" width="415" alt="Rispense, a budgeting app that shows what's safe to spend once your bills are out. React Native, Firebase."></a> <a href="https://github.com/Ur-cauz/Cauzify"><img src="images/cauzify.png" width="415" alt="Cauzify, a music player for your own Navidrome server. JavaScript, PWA."></a> <a href="https://github.com/Ur-cauz/Home-Server-Dashboard"><img src="images/botmon.png" width="415" alt="Bot Monitor: watch, restart and stop your bots over SSH. Next.js, TypeScript."></a> <a href="https://github.com/Ur-cauz/ESP32-Game-Box"><img src="images/gamebox.png" width="415" alt="ESP32 Game Box: six button-and-light games, run from your phone. C++, ESP32."></a> <a href="https://github.com/Ur-cauz/WasherOS"><img src="images/washer.png" width="415" alt="WasherOS, a car wash demo: a QR code per car, invoices and reports. Next.js, TypeScript."></a> <a href="https://github.com/Ur-cauz/Multi-purpose-Discord-Bot"><img src="images/leader.png" width="415" alt="Leaderboard Bot: message rankings and moderation for Discord. Node.js, Discord."></a>
 
-📫 **Discord:** `urcauz`
+## What I work with
 
----
+- **Web and apps:** TypeScript, JavaScript, React, Next.js, React Native, Tailwind CSS
+- **Servers:** Node.js, Python, Docker, Linux, Firebase, MongoDB
+- **Hardware:** ESP32, C++, PCB design in EasyEDA and KiCad, Blender for cases
 
-## 🚧 Currently Building
+## Work with me
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-Building%20Something%20New-7F3FBF?style=for-the-badge&labelColor=1a1a2e" alt="Currently building" />
-</p>
-
-| Project | Status | Stack | Links |
-|---|---|---|---|
-| **C-lab** | 🟢 Completed | Docker · Network · HomeLabbing | [View Lab (Read-ONLY)](https://cauz.is-a.dev/lab) |
-| **Rispense Android** | 🟡 In development | React Native · Expo · Firebase | [Repository](https://github.com/Ur-cauz/Rispense-Android) |
-| **Rispense Waitlist** | 🟢 Live | React · Firebase | [Visit website](https://rispense.app/) |
-| **CJAM** | 🔵 Hardware project | ESP32 · C++ · PCB Design | [Repository](https://github.com/Ur-cauz/CJAM) |
-| **Custom PCB** | 🟢 Completed | EasyEDA · KiCad | [PCB preview](https://github.com/Ur-cauz/CJAM/blob/main/Images/pcb-front.png) |
-| **PCB 3D Model** | 🟢 Completed | Blender · EasyEDA | [View render](https://github.com/Ur-cauz/CJAM/blob/main/Images/case-render.png) |
-| **Web Scraper** | 🟣 Learning | JavaScript · APIs | In progress |
-
----
-
-## 🧰 Technologies & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,firebase,git,github,linux,cpp,arduino,blender" alt="Technologies and tools" />
-</p>
-
----
-
-## 🌐 Find Me Here
-
-<p align="center">
-  <a href="https://discord.gg/uujW9psSvt">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="mailto:urcauzz@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Ur-cauz">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <i>Build useful things. Learn relentlessly. Ship what matters.</i>
-</p>
+I take on websites, web apps, bots, automation and ESP32 projects. Tell me the problem, who it's for and any deadline, by [email](mailto:urcauzz@gmail.com) or through [my site](https://www.cauzlab.in).
